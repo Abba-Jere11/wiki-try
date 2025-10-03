@@ -1,0 +1,64 @@
+/* Detail pages responsive improvements */
+.max-w-4xl {
+  padding-left: 1rem !important;
+  padding-right: 1rem !important;
+}
+
+@media (min-width: 640px) {
+  .max-w-4xl {
+    padding-left: 1.5rem !important;
+    padding-right: 1.5rem !important;
+  }
+}
+
+@media (min-width: 1024px) {
+  .max-w-4xl {
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
+  }
+}
+
+/* Fix flex layouts on detail pages to be responsive */
+.flex.items-start.justify-between {
+  flex-direction: column !important;
+  gap: 1rem !important;
+}
+
+@media (min-width: 640px) {
+  .flex.items-start.justify-between {
+    flex-direction: row !important;
+    align-items: flex-start !important;
+  }
+}
+
+.flex.items-start.space-x-6 {
+  flex-direction: column !important;
+  gap: 1rem !important;
+}
+
+@media (min-width: 640px) {
+  .flex.items-start.space-x-6 {
+    flex-direction: row !important;
+    gap: 1.5rem !important;
+  }
+}
+
+/* Make buttons responsive on detail pages */
+.flex.items-center.space-x-2 {
+  width: 100% !important;
+  justify-content: center !important;
+}
+
+@media (min-width: 640px) {
+  .flex.items-center.space-x-2 {
+    width: auto !important;
+    justify-content: flex-start !important;
+  }
+}
+
+/* Hide text on small screens for back buttons */
+@media (max-width: 639px) {
+  .flex.items-center.space-x-2 span:last-child {
+    display: none !important;
+  }
+}
