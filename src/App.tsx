@@ -25,7 +25,7 @@ import RequestArticle from "./pages/RequestArticle";
 import NotFound from "./pages/NotFound";
 import Approvals from "./pages/admin/Approvals";
 import { RequestPartner } from "./pages/RequestPartner";
-import { Partners } from "./pages/partners";
+
 import { Entities } from "./pages/Entities";
 import { EntityDetail } from "./pages/EntityDetail";
 import { RequestProject } from "./pages/RequestProject";
@@ -33,6 +33,7 @@ import { Projects } from "./pages/Projects";
 import { ProjectDetail } from "./pages/ProjectDetail";
 import { PartnerDetail } from "./pages/PartnerDetail";
 import { RequestEntity } from "./pages/RequestEntity";
+import { Partners } from "./pages/partners";
 
 
 
